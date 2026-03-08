@@ -1,0 +1,14 @@
+{
+    "Id" : "claudecode",
+    "Name" : "ClaudeCode",
+    "Version" : "0.0.1",
+    "CompatVersion" : "0.0.1",
+    "Vendor" : "zloi.space",
+    "VendorId" : "zloi.space",
+    "Copyright" : "(C) zloi.space",
+    "License" : "Краткая информация о лицензии",
+    "Description" : "Integration with Claude Code AI assistant for Qt Creator",
+    "Url" : "https://zloi.space",
+    "DocumentationUrl" : "",
+    ${IDE_PLUGIN_DEPENDENCIES}
+}
